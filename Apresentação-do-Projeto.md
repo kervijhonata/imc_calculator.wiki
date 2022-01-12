@@ -1,4 +1,4 @@
-![landing image do projeto principal](https://imgur.com/K8YecAF)
+![landing image do projeto principal](https://ibb.co/pRvg7WF)
 
 # Bem vindo(a)!
 
