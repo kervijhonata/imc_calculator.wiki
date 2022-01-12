@@ -1,4 +1,4 @@
-![landing image do projeto principal](https://ibb.co/pRvg7WF)
+![landing image do projeto principal](https://github.com/kervijhonata/imc_calculator/blob/main/publish/landing.png?raw=true)
 
 # Bem vindo(a)!
 
